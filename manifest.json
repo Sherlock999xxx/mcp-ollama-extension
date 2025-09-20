@@ -1,0 +1,39 @@
+{
+  "$schema": "https://schemas.anthropic.com/mcpb/manifest-0.1.json",
+  "manifest_version": "0.1",
+  "name": "mcp-ollama",
+  "version": "1.0.0",
+  "description": "Ollama MCP Extension - Complete control over Ollama local AI models and services",
+  "author": {
+    "name": "Claude",
+    "email": "noreply@anthropic.com"
+  },
+  "license": "MIT",
+  "server": {
+    "type": "binary",
+    "entry_point": "./ollama-mcp-server.exe",
+    "mcp_config": {
+      "command": "./ollama-mcp-server.exe",
+      "args": []
+    }
+  },
+  "tools": [
+    {
+      "name": "ollama-control",
+      "description": "Complete Ollama control - manage service, models, and run AI inference"
+    }
+  ],
+  "compatibility": {
+    "platforms": ["win32"],
+    "architecture": ["x64"],
+    "mcp_version": ">=2024-11-05"
+  },
+  "keywords": [
+    "ollama",
+    "llm",
+    "ai",
+    "local",
+    "models",
+    "inference"
+  ]
+}
